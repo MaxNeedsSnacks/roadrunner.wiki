@@ -1,4 +1,6 @@
-# Rule Overrides (`config/roadrunner/rules.properties`)
+# Rule Overrides
+
+This section concerns the `config/roadrunner/rules.properties` file.
 
 Much like Lithium, RoadRunner uses the [.properties file format](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html) to define *overrides* for specific features and tweaks, meaning users (and modders, through adding a `roadrunner.overrides.properties` file to their mod's `resources`) can forcefully disable modules that may cause issues with other mods, as well as also forcefully *enable* unstable or "staging" modules that are otherwise disabled by default.
 
@@ -17,7 +19,9 @@ mixin.gen.biome_noise_cache=false
 
 The remarks after the `#` are comments and exist for your own book-keeping. As such, you don't need to include them, but you might want to include a note as to why you're modifying a default value.
 
-# General Configuration (`config/roadrunner/(client|common).toml`)
+# General Configuration
+
+This section concerns the files `config/roadrunner/client.toml` and `config/roadrunner/common.toml`
 
 This is a more general configuration file that is specific to RoadRunner, and will be used to fine-tune certain tweaks in the future, like for example adjusting the max amount of tasks that may be batched together by the game's lighting engine (see `world.light_batching.size`). Changes to this config file additionally require that the corresponding mixin rules aren't disabled, and you may find more detailed descriptions of what each of the config options do in the actual configuration file.
 
