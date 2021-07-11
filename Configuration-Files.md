@@ -228,7 +228,7 @@ If true, an optimized map implementation will be used for entity data tracking w
 #### `mixin.entity.fast_fluid_check`
 (boolean, default: `true`)
 
-If true, uses Forge's reverse tags for empty or single-element tags to speed up retrieving the type of fluid a given Entity is submerged in.
+If true, will attempt to use Forge's reverse tags for empty or single-element tags while checking what kind of fluid an entity is submerged in, rather than iterating over the entire set of fluid tags every time. This provides a speed-up over vanilla behaviour for large fluid tag collections especially, as this check is performed each tick and for "empty" fluid states (meaning entities that aren't submerged in any fluid) as well.
 
 #### `mixin.entity.fast_suffocation_check`
 (boolean, default: `true`)
