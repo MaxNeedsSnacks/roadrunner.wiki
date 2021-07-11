@@ -225,6 +225,11 @@ If true, unnecessary locking code will be removed from the data tracker used for
 
 If true, an optimized map implementation will be used for entity data tracking which avoids integer boxing and a map lookup by using a simple array.
 
+#### `mixin.entity.fast_fluid_check`
+(boolean, default: `true`)
+
+If true, uses Forge's reverse tags for empty or single-element tags to speed up retrieving the type of fluid a given Entity is submerged in.
+
 #### `mixin.entity.fast_suffocation_check`
 (boolean, default: `true`)
 
