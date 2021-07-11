@@ -165,7 +165,7 @@ If there are no oversized blocks, `mixin.entity.fast_suffocation_check` and `mix
 If true, a static analysis is performed on all Entity classes. Class groups for entities with hitboxes like boats and shulkers or collision behavior like boats and minecarts will be used by `mixin.entity.collisions` to avoid scanning all entities of classes for special collision behavior.
 
 #### `mixin.chunk.no_locking`
-(boolean, default: `true`)
+(boolean, default: `false`)
 
 If enabled, this option will remove debug statements in the chunk section code.
 
@@ -216,9 +216,9 @@ If true, a number of optimizations will be applied to entity collision detection
 If false, all following data tracker optimizations will disabled.
 
 #### `mixin.entity.data_tracker.no_locks`
-(boolean, default: `true`)
+(boolean, default: `false`)
 
-If true, unnecessary locking code will be removed from the data tracker used for entities. This code used to have a purpose in older versions of the game, but has since become irrelevant. This could, however unlikely, cause issues if mods are installed which try to access the data tracker on the wrong thread.
+If true, unnecessary locking code will be removed from the data tracker used for entities. This code used to have a purpose in older versions of the game, but has since become irrelevant. This could, however unlikely, cause issues if mods are installed which try to access the data tracker on the wrong thread, and is thus disabled by default.
 
 #### `mixin.entity.data_tracker.use_arrays`
 (boolean, default: `true`)
