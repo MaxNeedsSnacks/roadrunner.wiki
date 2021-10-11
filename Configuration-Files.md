@@ -215,11 +215,6 @@ If true, a number of optimizations will be applied to entity collision detection
 
 If false, all following data tracker optimizations will disabled.
 
-#### `mixin.entity.data_tracker.no_locks`
-(boolean, default: `false`)
-
-If true, unnecessary locking code will be removed from the data tracker used for entities. This code used to have a purpose in older versions of the game, but has since become irrelevant. This could, however unlikely, cause issues if mods are installed which try to access the data tracker on the wrong thread, and is thus disabled by default.
-
 #### `mixin.entity.data_tracker.use_arrays`
 (boolean, default: `true`)
 
